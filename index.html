@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MusicFlow — Ta musique, simplement</title>
+  <meta name="description" content="Écoute tes morceaux, albums et playlists sur Android.">
+  <meta name="theme-color" content="#0C111B">
+
+  <!-- Open Graph / WhatsApp, Messages, Discord, Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MusicFlow">
+  <meta property="og:title" content="MusicFlow — Ta musique, simplement">
+  <meta property="og:description" content="Écoute tes morceaux, albums et playlists sur Android.">
+  <meta property="og:url" content="https://joker-00001.github.io/musicflow-releases/">
+  <meta property="og:image" content="https://joker-00001.github.io/musicflow-releases/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MusicFlow — Ta musique, simplement">
+  <meta name="twitter:description" content="Écoute tes morceaux, albums et playlists sur Android.">
+  <meta name="twitter:image" content="https://joker-00001.github.io/musicflow-releases/preview.png">
+
+  <!-- Inline SVG favicon matching musicflow_foreground.xml -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%230C101B'/%3E%3Cpath fill='%2360DFB2' d='M48,29v39c-3,-2 -7,-2 -11,-1c-7,2 -10,7 -8,12c2,5 9,7 15,5c6,-2 10,-6 10,-11v-26l22,-5v19c-3,-2 -7,-2 -11,-1c-7,2 -10,7 -8,12c2,5 9,7 15,5c6,-2 10,-6 10,-11v-45z'/%3E%3C/svg%3E">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      min-height: 100%;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 0%, rgba(99, 230, 176, 0.14), transparent 70%),
+        #0C111B;
+      color: #F1F5FC;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      line-height: 1.5;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: #141E2D;
+      border: 1px solid #304158;
+      border-radius: 28px;
+      padding: 36px 28px 30px;
+      text-align: center;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    }
+    .icon-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 22px;
+      border-radius: 24px;
+      background: #0C101B;
+      border: 1.5px solid rgba(99, 230, 176, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(99, 230, 176, 0.12);
+    }
+    .icon-wrap svg {
+      width: 78px;
+      height: 78px;
+      display: block;
+    }
+    h1 {
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    h1 .accent {
+      color: #63E6B0;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: #A6B5CA;
+      margin: 0 auto 28px;
+      max-width: 340px;
+    }
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      background: #63E6B0;
+      color: #09271E;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .cta:hover {
+      opacity: 0.92;
+    }
+    .cta:active {
+      transform: scale(0.98);
+    }
+    .cta svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+    .tip {
+      margin-top: 22px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(12, 17, 27, 0.65);
+      border: 1px solid #304158;
+      font-size: 13px;
+      color: #A6B5CA;
+      text-align: left;
+    }
+    .tip strong {
+      color: #F1F5FC;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 18px;
+      font-size: 12px;
+      color: rgba(166, 181, 202, 0.72);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon-wrap" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+        <path fill="#63E6B0" d="M48,29v39c-3,-2 -7,-2 -11,-1c-7,2 -10,7 -8,12c2,5 9,7 15,5c6,-2 10,-6 10,-11v-26l22,-5v19c-3,-2 -7,-2 -11,-1c-7,2 -10,7 -8,12c2,5 9,7 15,5c6,-2 10,-6 10,-11v-45z"/>
+      </svg>
+    </div>
+
+    <h1>Music<span class="accent">Flow</span></h1>
+    <p class="subtitle">Tes morceaux, favoris, albums et playlists dans une application Android simple et fluide.</p>
+
+    <a class="cta" href="https://github.com/Joker-00001/musicflow-releases/releases/latest/download/MusicFlow.apk">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12"/>
+        <path d="m7 10 5 5 5-5"/>
+        <path d="M5 21h14"/>
+      </svg>
+      <span>Télécharger pour Android</span>
+    </a>
+
+    <p class="tip">
+      Si Android affiche une vérification Play Protect, touchez <strong>« Plus de détails »</strong> puis <strong>« Installer quand même »</strong>.
+    </p>
+    <p class="footer">Dernière version officielle · APK Android</p>
+  </main>
+</body>
+</html>
